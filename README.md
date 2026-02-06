@@ -1,1 +1,3 @@
-# El-patr-n-oro-internacional-mitos-y-realidades-del-siglo-XIX
+# El-patrón-oro-internacional-mitos-y-realidades-del-siglo-XIX
+Pasado definitivamente a la historia. Las recientes dificultades del sistema monetario internacional y las controversias que suscita demuestran palpablemente que no es así. De todo ello hay que alegrarse ya que de este modo no podrá sino mejorar el conocimiento de los mecanismos monetarios del siglo xix. 
+The recent difficulties of the international monetary system and the controversies they generate clearly demonstrate that this is not the case. This should be welcomed, as it can only lead to a better understanding of the monetary mechanisms of the nineteenth century.
